@@ -1,0 +1,5 @@
+venv/
+.venv/
+__pycache__/
+waste_raw.csv
+streamlit.log
